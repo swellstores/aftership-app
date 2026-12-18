@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.swell.store/setting.json",
   "label": "AfterShip",
-  "description": "Send Swell shipments to AfterShip as trackings and bring their delivery status back to the order. In AfterShip, create an API key in Settings → API keys and copy the webhook secret from Settings → Webhooks.",
+  "description": "Send Swell shipments to AfterShip as trackings and bring their delivery status back to the order.",
   "actions": [
     {
       "id": "test_connection",
@@ -23,7 +23,7 @@
       },
       "modal": {
         "title": "Send existing shipments",
-        "description": "Creates an AfterShip tracking for each shipment with a tracking number that the app hasn't sent yet, using the current settings. Canceled shipments are skipped. Runs in the background.",
+        "description": "Canceled shipments are skipped. Runs in the background.",
         "submit_label": "Send shipments",
         "fields": [
           {
@@ -56,7 +56,7 @@
       "label": "API key",
       "type": "secret",
       "required": true,
-      "description": "AfterShip → Settings → API keys. A key with the default permissions works; if you restrict it, allow reading and writing trackings."
+      "description": "AfterShip → Settings → API keys. If you restrict its permissions, allow reading and writing trackings."
     },
     {
       "id": "enabled",
@@ -64,12 +64,11 @@
       "type": "boolean",
       "ui": "toggle",
       "default": true,
-      "description": "Turns off everything the app sends to AfterShip and ignores incoming webhooks, without uninstalling it"
+      "description": "When off, nothing is sent to AfterShip and its webhooks are ignored"
     },
     {
       "type": "field_group",
       "label": "Shipments",
-      "description": "Shipments with a tracking number become AfterShip trackings. AfterShip then tracks them with the carrier and, if you've set them up in AfterShip, sends its own notifications to the customer.",
       "fields": [
         {
           "id": "sync_shipments",
@@ -92,14 +91,13 @@
           "label": "Delete trackings of canceled shipments",
           "type": "boolean",
           "ui": "toggle",
-          "default": true,
-          "description": "Deletes the AfterShip tracking when the shipment is canceled or deleted in Swell"
+          "default": true
         },
         {
           "id": "shipment_tags",
           "label": "Tags",
           "type": "short_text",
-          "description": "Optional. Comma-separated tags added to every tracking in AfterShip, e.g. swell"
+          "description": "Comma-separated, added to every tracking, e.g. swell"
         }
       ]
     },
@@ -112,7 +110,7 @@
           "id": "webhook_secret",
           "label": "Webhook secret",
           "type": "secret",
-          "description": "AfterShip → Settings → Webhooks → webhook secret. Required: webhooks without a valid signature are rejected."
+          "description": "AfterShip → Settings → Webhooks. Required: webhooks without a valid signature are rejected."
         },
         {
           "id": "webhook_url",
