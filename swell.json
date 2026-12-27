@@ -13,28 +13,28 @@
 	],
 	"images": [
 		{
+			"id": "cover",
+			"title": "AfterShip for Swell",
+			"description": "Shipments go to AfterShip when they get a tracking number, and each delivery's status comes back to the order.",
+			"image_src": "assets/screenshots/1-cover.png"
+		},
+		{
+			"id": "how-it-works",
+			"title": "From tracking number to delivered",
+			"description": "Each shipment is tracked in AfterShip with its order number, destination and customer, and its status comes back to Swell.",
+			"image_src": "assets/screenshots/2-how-it-works.png"
+		},
+		{
+			"id": "on-the-order",
+			"title": "Delivery status, right on the order",
+			"description": "Open an order to see its delivery status, estimated delivery date and tracking page.",
+			"image_src": "assets/screenshots/3-on-the-order.png"
+		},
+		{
 			"id": "settings",
-			"title": "Connected with an API key",
-			"description": "Paste your AfterShip API key and webhook secret, then test the connection.",
-			"image_src": "assets/screenshots/1-settings.png"
-		},
-		{
-			"id": "trackings",
-			"title": "Every shipment tracked in AfterShip",
-			"description": "Shipments with a tracking number become AfterShip trackings, with the order and customer attached.",
-			"image_src": "assets/screenshots/2-trackings.png"
-		},
-		{
-			"id": "order",
-			"title": "Delivery status on the order",
-			"description": "Status, estimated delivery and the latest scan on the order's AfterShip tab.",
-			"image_src": "assets/screenshots/3-order.png"
-		},
-		{
-			"id": "import",
-			"title": "Send recent shipments",
-			"description": "Send shipments from the last 7, 30 or 90 days in one click.",
-			"image_src": "assets/screenshots/4-import.png"
+			"title": "Decide which details AfterShip sees",
+			"description": "Send shipments automatically, share customer contact details for notifications, and add your own tags.",
+			"image_src": "assets/screenshots/4-settings.png"
 		}
 	]
 }
